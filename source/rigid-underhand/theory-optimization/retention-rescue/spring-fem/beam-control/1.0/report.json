@@ -1,0 +1,31 @@
+{
+  "control": true,
+  "h_mm": 1.0,
+  "vertices": 357,
+  "elements": 1033,
+  "DOFs": 6192,
+  "finite_load_patch_mm2": 8.000000000000018,
+  "unit_modulus_MPa": 1.0,
+  "nu": 0.3,
+  "reactions": {
+    "2": {
+      "iterations": 34,
+      "relative_residual": 8.584356590511013e-10,
+      "reaction_N": [
+        1.1391651510983536e-11,
+        -1.1422245094205863e-11,
+        -1.0000000000086562
+      ],
+      "applied_N": [
+        0.0,
+        0.0,
+        0.9999999999999998
+      ]
+    }
+  },
+  "wall_seconds": 1.1103033400140703,
+  "scope": "Linear homogeneous 3D elasticity, quadratic tetrahedra. Whole root bonded ideal fixture, not a bolt/thread contact model. Actual free geometry; only constrained thread void filled. Not anisotropic PETG, contact release, fatigue, creep or physical validation.",
+  "deflection_mm_at_E1000": 0.9916241940708382,
+  "Euler_Bernoulli_mm": 1.0,
+  "relative_error_vs_EB": 0.008375805929161761
+}

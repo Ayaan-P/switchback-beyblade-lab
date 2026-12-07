@@ -1,0 +1,21 @@
+{
+  "passed": true,
+  "cases": [
+    {
+      "case": "unchanged reference",
+      "expected_pass": true,
+      "actual_pass": true,
+      "checks": 382
+    },
+    {
+      "case": "1mm datum error rejected",
+      "expected_pass": false,
+      "actual_pass": false
+    },
+    {
+      "case": "filled central socket rejected",
+      "expected_pass": false,
+      "actual_pass": false
+    }
+  ]
+}

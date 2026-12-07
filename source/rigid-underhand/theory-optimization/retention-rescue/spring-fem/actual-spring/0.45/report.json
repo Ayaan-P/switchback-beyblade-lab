@@ -1,0 +1,460 @@
+{
+  "control": false,
+  "h_mm": 0.45,
+  "vertices": 4234,
+  "elements": 14778,
+  "DOFs": 79875,
+  "finite_load_patch_mm2": 1.536796701998368,
+  "unit_modulus_MPa": 1.0,
+  "nu": 0.38,
+  "reactions": {
+    "1": {
+      "iterations": 187,
+      "relative_residual": 5.624704431167279e-09,
+      "reaction_N": [
+        1.9315660182428473e-12,
+        -0.9999999999905603,
+        3.08530978543331e-12
+      ],
+      "applied_N": [
+        0.0,
+        1.0,
+        0.0
+      ]
+    },
+    "2": {
+      "iterations": 193,
+      "relative_residual": 2.7905066935986897e-08,
+      "reaction_N": [
+        -3.0259739158822185e-11,
+        -4.6578185752821355e-11,
+        -0.9999999996246047
+      ],
+      "applied_N": [
+        0.0,
+        0.0,
+        1.0
+      ]
+    }
+  },
+  "wall_seconds": 16.30939714401029,
+  "scope": "Linear homogeneous 3D elasticity, quadratic tetrahedra. Whole root bonded ideal fixture, not a bolt/thread contact model. Actual free geometry; only constrained thread void filled. Not anisotropic PETG, contact release, fatigue, creep or physical validation.",
+  "toe_compliance_mm_per_N_at_E1": [
+    [
+      11100.030871246629,
+      -7861.143654652065
+    ],
+    [
+      -7861.143660999489,
+      57332.86033061385
+    ]
+  ],
+  "load_cases": [
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": -1.2,
+      "axial_force_N": 0.00673993397023733,
+      "tangent_force_N": -0.008087920764284795,
+      "max_vonMises_MPa": 1.0284710780720332,
+      "p99p9_vonMises_MPa": 0.7145029843848357
+    },
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": -0.85,
+      "axial_force_N": 0.007029620836771859,
+      "tangent_force_N": -0.00597517771125608,
+      "max_vonMises_MPa": 1.0462411027446064,
+      "p99p9_vonMises_MPa": 0.6992133445533322
+    },
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": 0.0,
+      "axial_force_N": 0.007848901963115818,
+      "tangent_force_N": 0.0,
+      "max_vonMises_MPa": 1.1106568317594352,
+      "p99p9_vonMises_MPa": 0.6955660074747161
+    },
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": 0.85,
+      "axial_force_N": 0.00888434568129235,
+      "tangent_force_N": 0.007551693829098498,
+      "max_vonMises_MPa": 1.2175546792772072,
+      "p99p9_vonMises_MPa": 0.8500907074306919
+    },
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": 1.2,
+      "axial_force_N": 0.009394672456373035,
+      "tangent_force_N": 0.011273606947647641,
+      "max_vonMises_MPa": 1.2787512031464026,
+      "p99p9_vonMises_MPa": 0.9456166230834864
+    },
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": -1.2,
+      "axial_force_N": 0.01048434173148029,
+      "tangent_force_N": -0.012581210077776349,
+      "max_vonMises_MPa": 1.5998438992231632,
+      "p99p9_vonMises_MPa": 1.1114490868208555
+    },
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": -0.85,
+      "axial_force_N": 0.010934965746089558,
+      "tangent_force_N": -0.009294720884176124,
+      "max_vonMises_MPa": 1.6274861598249433,
+      "p99p9_vonMises_MPa": 1.0876652026385167
+    },
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": 0.0,
+      "axial_force_N": 0.012209403053735716,
+      "tangent_force_N": 0.0,
+      "max_vonMises_MPa": 1.7276884049591208,
+      "p99p9_vonMises_MPa": 1.0819915671828915
+    },
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": 0.85,
+      "axial_force_N": 0.01382009328201032,
+      "tangent_force_N": 0.011747079289708771,
+      "max_vonMises_MPa": 1.8939739455423221,
+      "p99p9_vonMises_MPa": 1.3223633226699647
+    },
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": 1.2,
+      "axial_force_N": 0.01461393493213583,
+      "tangent_force_N": 0.017536721918562995,
+      "max_vonMises_MPa": 1.989168538227737,
+      "p99p9_vonMises_MPa": 1.470959191463201
+    },
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": -1.2,
+      "axial_force_N": 0.01347986794047466,
+      "tangent_force_N": -0.01617584152856959,
+      "max_vonMises_MPa": 2.0569421561440664,
+      "p99p9_vonMises_MPa": 1.4290059687696715
+    },
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": -0.85,
+      "axial_force_N": 0.014059241673543717,
+      "tangent_force_N": -0.01195035542251216,
+      "max_vonMises_MPa": 2.0924822054892127,
+      "p99p9_vonMises_MPa": 1.3984266891066643
+    },
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": 0.0,
+      "axial_force_N": 0.015697803926231636,
+      "tangent_force_N": 0.0,
+      "max_vonMises_MPa": 2.2213136635188704,
+      "p99p9_vonMises_MPa": 1.3911320149494322
+    },
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": 0.85,
+      "axial_force_N": 0.0177686913625847,
+      "tangent_force_N": 0.015103387658196996,
+      "max_vonMises_MPa": 2.4351093585544143,
+      "p99p9_vonMises_MPa": 1.7001814148613839
+    },
+    {
+      "E_MPa": 1000.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": 1.2,
+      "axial_force_N": 0.01878934491274607,
+      "tangent_force_N": 0.022547213895295282,
+      "max_vonMises_MPa": 2.557502406292805,
+      "p99p9_vonMises_MPa": 1.8912332461669727
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": -1.2,
+      "axial_force_N": 0.010109900955355995,
+      "tangent_force_N": -0.012131881146427194,
+      "max_vonMises_MPa": 1.5427066171080501,
+      "p99p9_vonMises_MPa": 1.0717544765772538
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": -0.85,
+      "axial_force_N": 0.010544431255157789,
+      "tangent_force_N": -0.00896276656688412,
+      "max_vonMises_MPa": 1.5693616541169095,
+      "p99p9_vonMises_MPa": 1.0488200168299984
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": 0.0,
+      "axial_force_N": 0.011773352944673725,
+      "tangent_force_N": 0.0,
+      "max_vonMises_MPa": 1.6659852476391523,
+      "p99p9_vonMises_MPa": 1.043349011212074
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": 0.85,
+      "axial_force_N": 0.013326518521938526,
+      "tangent_force_N": 0.011327540743647746,
+      "max_vonMises_MPa": 1.8263320189158108,
+      "p99p9_vonMises_MPa": 1.2751360611460378
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": 1.2,
+      "axial_force_N": 0.014092008684559551,
+      "tangent_force_N": 0.01691041042147146,
+      "max_vonMises_MPa": 1.9181268047196038,
+      "p99p9_vonMises_MPa": 1.4184249346252296
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": -1.2,
+      "axial_force_N": 0.015726512597220434,
+      "tangent_force_N": -0.018871815116664522,
+      "max_vonMises_MPa": 2.399765848834744,
+      "p99p9_vonMises_MPa": 1.667173630231283
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": -0.85,
+      "axial_force_N": 0.016402448619134338,
+      "tangent_force_N": -0.013942081326264186,
+      "max_vonMises_MPa": 2.4412292397374156,
+      "p99p9_vonMises_MPa": 1.6314978039577752
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": 0.0,
+      "axial_force_N": 0.018314104580603573,
+      "tangent_force_N": 0.0,
+      "max_vonMises_MPa": 2.5915326074386815,
+      "p99p9_vonMises_MPa": 1.6229873507743375
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": 0.85,
+      "axial_force_N": 0.02073013992301548,
+      "tangent_force_N": 0.01762061893456316,
+      "max_vonMises_MPa": 2.840960918313483,
+      "p99p9_vonMises_MPa": 1.9835449840049473
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": 1.2,
+      "axial_force_N": 0.021920902398203747,
+      "tangent_force_N": 0.026305082877844495,
+      "max_vonMises_MPa": 2.983752807341606,
+      "p99p9_vonMises_MPa": 2.206438787194802
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": -1.2,
+      "axial_force_N": 0.02021980191071199,
+      "tangent_force_N": -0.024263762292854388,
+      "max_vonMises_MPa": 3.0854132342161003,
+      "p99p9_vonMises_MPa": 2.1435089531545075
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": -0.85,
+      "axial_force_N": 0.021088862510315578,
+      "tangent_force_N": -0.01792553313376824,
+      "max_vonMises_MPa": 3.138723308233819,
+      "p99p9_vonMises_MPa": 2.0976400336599967
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": 0.0,
+      "axial_force_N": 0.02354670588934745,
+      "tangent_force_N": 0.0,
+      "max_vonMises_MPa": 3.3319704952783047,
+      "p99p9_vonMises_MPa": 2.086698022424148
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": 0.85,
+      "axial_force_N": 0.026653037043877052,
+      "tangent_force_N": 0.022655081487295493,
+      "max_vonMises_MPa": 3.6526640378316215,
+      "p99p9_vonMises_MPa": 2.5502721222920757
+    },
+    {
+      "E_MPa": 1500.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": 1.2,
+      "axial_force_N": 0.028184017369119102,
+      "tangent_force_N": 0.03382082084294292,
+      "max_vonMises_MPa": 3.8362536094392077,
+      "p99p9_vonMises_MPa": 2.836849869250459
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": -1.2,
+      "axial_force_N": 0.016849834925593325,
+      "tangent_force_N": -0.02021980191071199,
+      "max_vonMises_MPa": 2.5711776951800833,
+      "p99p9_vonMises_MPa": 1.7862574609620894
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": -0.85,
+      "axial_force_N": 0.017574052091929648,
+      "tangent_force_N": -0.0149379442781402,
+      "max_vonMises_MPa": 2.6156027568615157,
+      "p99p9_vonMises_MPa": 1.7480333613833308
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": 0.0,
+      "axial_force_N": 0.019622254907789544,
+      "tangent_force_N": 0.0,
+      "max_vonMises_MPa": 2.776642079398587,
+      "p99p9_vonMises_MPa": 1.7389150186867903
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": 0.85,
+      "axial_force_N": 0.022210864203230877,
+      "tangent_force_N": 0.018879234572746244,
+      "max_vonMises_MPa": 3.043886698193018,
+      "p99p9_vonMises_MPa": 2.12522676857673
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.45,
+      "tangent_over_axial_force": 1.2,
+      "axial_force_N": 0.023486681140932584,
+      "tangent_force_N": 0.0281840173691191,
+      "max_vonMises_MPa": 3.1968780078660064,
+      "p99p9_vonMises_MPa": 2.364041557708716
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": -1.2,
+      "axial_force_N": 0.026210854328700725,
+      "tangent_force_N": -0.03145302519444087,
+      "max_vonMises_MPa": 3.9996097480579076,
+      "p99p9_vonMises_MPa": 2.7786227170521385
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": -0.85,
+      "axial_force_N": 0.027337414365223894,
+      "tangent_force_N": -0.02323680221044031,
+      "max_vonMises_MPa": 4.068715399562358,
+      "p99p9_vonMises_MPa": 2.719163006596292
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": 0.0,
+      "axial_force_N": 0.03052350763433929,
+      "tangent_force_N": 0.0,
+      "max_vonMises_MPa": 4.3192210123978025,
+      "p99p9_vonMises_MPa": 2.7049789179572294
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": 0.85,
+      "axial_force_N": 0.0345502332050258,
+      "tangent_force_N": 0.029367698224271932,
+      "max_vonMises_MPa": 4.734934863855805,
+      "p99p9_vonMises_MPa": 3.3059083066749118
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.7,
+      "tangent_over_axial_force": 1.2,
+      "axial_force_N": 0.036534837330339576,
+      "tangent_force_N": 0.04384180479640749,
+      "max_vonMises_MPa": 4.972921345569342,
+      "p99p9_vonMises_MPa": 3.6773979786580027
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": -1.2,
+      "axial_force_N": 0.03369966985118665,
+      "tangent_force_N": -0.04043960382142398,
+      "max_vonMises_MPa": 5.142355390360167,
+      "p99p9_vonMises_MPa": 3.5725149219241787
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": -0.85,
+      "axial_force_N": 0.035148104183859295,
+      "tangent_force_N": -0.0298758885562804,
+      "max_vonMises_MPa": 5.231205513723031,
+      "p99p9_vonMises_MPa": 3.4960667227666615
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": 0.0,
+      "axial_force_N": 0.03924450981557909,
+      "tangent_force_N": 0.0,
+      "max_vonMises_MPa": 5.553284158797174,
+      "p99p9_vonMises_MPa": 3.4778300373735807
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": 0.85,
+      "axial_force_N": 0.044421728406461754,
+      "tangent_force_N": 0.03775846914549249,
+      "max_vonMises_MPa": 6.087773396386036,
+      "p99p9_vonMises_MPa": 4.25045353715346
+    },
+    {
+      "E_MPa": 2500.0,
+      "required_toe_lift_mm": 0.9,
+      "tangent_over_axial_force": 1.2,
+      "axial_force_N": 0.04697336228186517,
+      "tangent_force_N": 0.0563680347382382,
+      "max_vonMises_MPa": 6.393756015732013,
+      "p99p9_vonMises_MPa": 4.728083115417432
+    }
+  ],
+  "source_SHA256": "9a5bce50d63ebcb65c68807a3160b34337461c2ede0166ffbd4c041b9c5ad15a"
+}

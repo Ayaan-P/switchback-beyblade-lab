@@ -1,0 +1,777 @@
+{
+  "old_negative_control": false,
+  "checks": 135,
+  "max_overlap_mm3": 4.0257510866559265e-15,
+  "failures": [],
+  "rows": [
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.125,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.25,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.375,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.625,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.75,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.875,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.125,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.25,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.375,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.625,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.75,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.875,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.125,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.25,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.375,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.625,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.75,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.875,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.125,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.25,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.375,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.625,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.75,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.875,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.125,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.25,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.375,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.625,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.75,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.875,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 5.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 23.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 22.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 22.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 21.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 21.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 20.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 20.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 19.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 19.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 18.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 18.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 17.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 17.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 16.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 16.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 15.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 15.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 14.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 14.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 13.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 13.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 12.5,
+      "overlap_mm3": 8.881784197001252e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 12.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 11.5,
+      "overlap_mm3": 4.440892098500626e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 11.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 10.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 10.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 9.5,
+      "overlap_mm3": 8.326672684688674e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 9.0,
+      "overlap_mm3": 7.216449660063518e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 8.5,
+      "overlap_mm3": 5.551115123125783e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 8.0,
+      "overlap_mm3": 1.1102230246251565e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 7.5,
+      "overlap_mm3": 1.6653345369377348e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 7.0,
+      "overlap_mm3": 2.400857290751901e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 6.5,
+      "overlap_mm3": 2.2768245622195593e-18
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 6.0,
+      "overlap_mm3": 8.76902717106276e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 5.5,
+      "overlap_mm3": 7.992738415563139e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 5.0,
+      "overlap_mm3": 1.3869114190434573e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 4.5,
+      "overlap_mm3": 1.9752537279427163e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 4.0,
+      "overlap_mm3": 1.5291587440735555e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 3.5,
+      "overlap_mm3": 9.759445855628268e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 3.0,
+      "overlap_mm3": 1.199940754398332e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 2.5,
+      "overlap_mm3": 2.517490339457029e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 2.0,
+      "overlap_mm3": 2.282679253950981e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 1.5,
+      "overlap_mm3": 1.4178653910679184e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 1.0,
+      "overlap_mm3": 3.3694293015418264e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 0.5,
+      "overlap_mm3": 1.0820337681405334e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 59.55,
+      "travel_mm": 0.0,
+      "overlap_mm3": 1.7753810574450135e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 23.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 22.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 22.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 21.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 21.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 20.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 20.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 19.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 19.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 18.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 18.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 17.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 17.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 16.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 16.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 15.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 15.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 14.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 14.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 13.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 13.0,
+      "overlap_mm3": 2.2551405187698492e-17
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 12.5,
+      "overlap_mm3": 1.3183898417423734e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 12.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 11.5,
+      "overlap_mm3": 6.245004513516506e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 11.0,
+      "overlap_mm3": 5.551115123125783e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 10.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 10.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 9.5,
+      "overlap_mm3": 4.440892098500626e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 9.0,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 8.5,
+      "overlap_mm3": 4.440892098500626e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 8.0,
+      "overlap_mm3": 5.551115123125783e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 7.5,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 7.0,
+      "overlap_mm3": 1.887379141862766e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 6.5,
+      "overlap_mm3": 4.0257510866559265e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 6.0,
+      "overlap_mm3": 2.6463206626026192e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 5.5,
+      "overlap_mm3": 1.052977149917922e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 5.0,
+      "overlap_mm3": 2.40692882291782e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 4.5,
+      "overlap_mm3": 1.0734143608692737e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 4.0,
+      "overlap_mm3": 3.634245682171411e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 3.5,
+      "overlap_mm3": 4.069552854424341e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 3.0,
+      "overlap_mm3": 3.4393603416671414e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 2.5,
+      "overlap_mm3": 1.111876432938197e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 2.0,
+      "overlap_mm3": 2.3462135012586316e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 1.5,
+      "overlap_mm3": 7.109452458166354e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 1.0,
+      "overlap_mm3": 5.877731027587041e-16
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 0.5,
+      "overlap_mm3": 1.627170620466245e-15
+    },
+    {
+      "case": "finger radial insertion",
+      "angle_deg": 239.55,
+      "travel_mm": 0.0,
+      "overlap_mm3": 2.9773275858624437e-15
+    }
+  ]
+}

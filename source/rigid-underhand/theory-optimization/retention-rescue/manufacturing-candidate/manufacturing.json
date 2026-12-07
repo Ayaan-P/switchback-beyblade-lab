@@ -1,0 +1,242 @@
+{
+  "parts": [
+    {
+      "name": "end-frame",
+      "source": "clamp-candidate/end-frame.stl",
+      "source_SHA256": "eacc08da093cf6b083d42badc2c5fade09d62a85338c196e1109d990ed6fc24b",
+      "print_SHA256": "cd8afb88fcdd698c2cff44c58c356695bd794b50ef04f1d3103bcb06aec99700",
+      "source_to_print": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          53.0
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          -1.0,
+          55.0
+        ],
+        [
+          0.0,
+          1.0,
+          6.123233995736766e-17,
+          16.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "print_extents_mm": [
+        106.0,
+        61.5,
+        19.350000381469727
+      ],
+      "CAD_mass_g_assuming_density_1p27": 25.670656403870364
+    },
+    {
+      "name": "tension-rod",
+      "source": "clamp-candidate/tension-rod.stl",
+      "source_SHA256": "38ba75236606324d8eef745549aa05e8eb6f57a16be1d72da59c1fa658c5632e",
+      "print_SHA256": "c2873372d59da8cb16fc00db8d8045a79b585a0471355b659d5d13cbde2ddc23",
+      "source_to_print": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          7.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          61.0
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          3.9000000953674316
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "print_extents_mm": [
+        14.0,
+        200.94366455078125,
+        7.800000190734863
+      ],
+      "CAD_mass_g_assuming_density_1p27": 7.6297321660973605
+    },
+    {
+      "name": "printed-nut",
+      "source": "clamp-candidate/printed-nut.stl",
+      "source_SHA256": "3c8c966bca89dd99bcc6748263e56e21c56b2f0cd3020af8ff20cc97b9f14fcb",
+      "print_SHA256": "66b840e2e092f2697ab66c4edfd902e4716a7aaa09e25bc532d85b4dc2157ac4",
+      "source_to_print": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          8.0
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          6.928203105926514
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          1.734723475976807e-18
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "print_extents_mm": [
+        16.0,
+        13.856406211853027,
+        8.0
+      ],
+      "CAD_mass_g_assuming_density_1p27": 1.308752053601203
+    },
+    {
+      "name": "output-shaft-detent",
+      "source": "detent-candidate/output-shaft-detent.stl",
+      "source_SHA256": "cfb566d17175055acd3c19489f69f9333dcfcbaceee95829dc42bc49f2cd74bb",
+      "print_SHA256": "8c8abf41fb86d1b59dd327ee6e8f4fe1ce90696996a5f4cfa1b7384d4790b5c6",
+      "source_to_print": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          16.000001907348633
+        ],
+        [
+          0.0,
+          -1.0,
+          -1.2246467991473532e-16,
+          16.0
+        ],
+        [
+          0.0,
+          1.2246467991473532e-16,
+          -1.0,
+          26.020000457763672
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "print_extents_mm": [
+        31.999998092651367,
+        31.999998092651367,
+        44.81999969482422
+      ],
+      "CAD_mass_g_assuming_density_1p27": 5.285701991141953
+    },
+    {
+      "name": "spring-finger",
+      "source": "detent-candidate/spring-finger.stl",
+      "source_SHA256": "252f9d26ef63ba07657c69a4cd1633a098ea642af9a8201768b5820322c49bb9",
+      "print_SHA256": "039310e05bb9705eca812ec68712c2082349452029cf875cab284a6b0296fe5e",
+      "source_to_print": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          6.699999809265137
+        ],
+        [
+          0.0,
+          6.123233995736766e-17,
+          1.0,
+          10.5
+        ],
+        [
+          0.0,
+          -1.0,
+          6.123233995736766e-17,
+          7.000000000000001
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "print_extents_mm": [
+        21.799999237060547,
+        6.099999904632568,
+        10.0
+      ],
+      "CAD_mass_g_assuming_density_1p27": 0.2871018094840004
+    },
+    {
+      "name": "printed-coarse-screw",
+      "source": "detent-candidate/printed-coarse-screw.stl",
+      "source_SHA256": "f3b8bd7ed94eef2623e5bed4970a194d43760d7d518675953169ef6b3af1c43b",
+      "print_SHA256": "2869f2828a3871e30f0057f1cc57d666d8c0a9a5f046c56553b21891c917ca39",
+      "source_to_print": [
+        [
+          1.0,
+          0.0,
+          0.0,
+          -0.30000001192092896
+        ],
+        [
+          0.0,
+          1.0,
+          0.0,
+          2.5
+        ],
+        [
+          0.0,
+          0.0,
+          1.0,
+          9.699999809265137
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "print_extents_mm": [
+        5.0,
+        5.0,
+        4.799999713897705
+      ],
+      "CAD_mass_g_assuming_density_1p27": 0.04667525359374758
+    }
+  ],
+  "counts": {
+    "end-frame": 2,
+    "tension-rod": 3,
+    "printed-nut": 3,
+    "output-shaft-detent": 1,
+    "spring-finger": 2,
+    "printed-coarse-screw": 2
+  },
+  "assembly_parts": 13,
+  "note": "All replacement parts; not test coupons. Structural/contact/physical acceptance incomplete. No printer dispatch."
+}

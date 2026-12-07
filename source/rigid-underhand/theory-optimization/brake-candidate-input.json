@@ -1,0 +1,91 @@
+{
+  "chosen": {
+    "name": "two-48-36-18",
+    "kind": "rack",
+    "rin": 0.012891550390443521,
+    "ratios": [
+      2.6666666666666665,
+      2.0
+    ],
+    "radii": [
+      0.012891550390443521,
+      0.012891550390443521
+    ],
+    "inertias": [
+      1.406013244204618e-05,
+      5.25626923121742e-06,
+      9.210515084014233e-07
+    ],
+    "big_teeth": [
+      48,
+      36
+    ],
+    "input_teeth": 18
+  },
+  "energy_J": 2.2072056707775904,
+  "meta": {
+    "loss_mass": 2.9444845844460428,
+    "constant_force": 0.09180499718965522,
+    "physical_mass": 2.17187127254685,
+    "omega_per_v": 413.70767454680407,
+    "parasitic_output_inertia": 2.7294203473714645e-06,
+    "ratio": 5.333333333333333,
+    "t": 0.2455881990695769,
+    "x": 0.21600000000000003,
+    "v": 1.6190129770065995,
+    "stroke_completed": true,
+    "stored_rotor_energy_J": 2.2072056707775904
+  },
+  "omega": 669.7980937784987,
+  "nominal": {
+    "ir": 9.839770846740251e-06,
+    "F": 25.0,
+    "V": 4.0,
+    "T": 0.3,
+    "loss": {
+      "name": "nominal",
+      "mu": 0.1,
+      "eta": 0.95,
+      "guide_mu": 0.1,
+      "tau0": 0.0001
+    },
+    "L": 0.216
+  },
+  "baseline": {
+    "chosen": {
+      "name": "baseline-16-32-16",
+      "kind": "rack",
+      "rin": 0.011459155902616465,
+      "ratios": [
+        2.0
+      ],
+      "radii": [
+        0.011459155902616465
+      ],
+      "inertias": [
+        3.425862010930846e-06,
+        7.675914125013948e-07
+      ],
+      "big_teeth": [
+        32
+      ],
+      "input_teeth": 16
+    },
+    "energy_J": 1.4564203105676916,
+    "meta": {
+      "loss_mass": 0.4595586259380641,
+      "constant_force": 0.032017961024351366,
+      "physical_mass": 0.36981158378029594,
+      "omega_per_v": 174.53292519943295,
+      "parasitic_output_inertia": 1.6240569152341063e-06,
+      "ratio": 2.0,
+      "t": 0.11144732334772729,
+      "x": 0.21600000000000003,
+      "v": 3.117371074721255,
+      "stroke_completed": true,
+      "stored_rotor_energy_J": 1.4564203105676916
+    }
+  },
+  "time_reserve_fraction": 0.1,
+  "source_scope": "Candidate CAD inertia plus the archived fork replacing the straight key. Common hand model; actual archived matched-top inertia used to RESELECT the candidate, with ten percent pull-time reserve. This is not a whole-launch trajectory."
+}

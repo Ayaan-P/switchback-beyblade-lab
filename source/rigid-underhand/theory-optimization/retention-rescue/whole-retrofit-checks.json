@@ -1,0 +1,49 @@
+{
+  "checks": 1336,
+  "failures": [],
+  "native_end_face_contacts": [
+    {
+      "frame": "front",
+      "case": "case-left",
+      "overlap_mm3": 0.0
+    },
+    {
+      "frame": "front",
+      "case": "case-right",
+      "overlap_mm3": 0.0
+    },
+    {
+      "frame": "front",
+      "case": "case-brake-cover",
+      "overlap_mm3": 0.0
+    },
+    {
+      "frame": "back",
+      "case": "case-left",
+      "overlap_mm3": 0.0
+    },
+    {
+      "frame": "back",
+      "case": "case-right",
+      "overlap_mm3": 0.0
+    },
+    {
+      "frame": "back",
+      "case": "case-brake-cover",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "structural_bounds": {
+    "assumed_total_preload_N": 150,
+    "assumed_bay_point_load_N": 75.0,
+    "bay_span_mm": 46.0,
+    "bay_deflection_mm_at_E1000": 0.06992852738432148,
+    "bay_stress_MPa_with_K1p5": 5.824046912981802,
+    "centre_neck_tip_deflection_mm_at_50N": 0.023922293526785713,
+    "centre_neck_root_stress_MPa_with_K1p5": 2.3856026785714284,
+    "rod_nominal_tensile_stress_MPa_at_50N": 1.768388256576615,
+    "rod_axial_extension_mm_at_50N_E1000": 0.3252838246080149,
+    "rod_extension_change_mm_per_10N_imbalance": 0.06505676492160298,
+    "scope": "Ideal 46mm beam bays + cantilever neck + axial rod bounds. Not a 3D frame/contact/preload solution, material allowables or proof of loaded journal alignment. Three-point preload must be balanced; material and printed stiffness unmeasured."
+  }
+}

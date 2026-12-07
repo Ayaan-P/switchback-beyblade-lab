@@ -1,0 +1,30 @@
+{
+  "parts": [
+    {
+      "name": "end-frame",
+      "quantity": 2,
+      "volume_mm3": 20214.539712240814
+    },
+    {
+      "name": "tension-rod",
+      "quantity": 3,
+      "volume_mm3": 6009.209244830942
+    },
+    {
+      "name": "printed-nut",
+      "quantity": 3,
+      "volume_mm3": 1030.5058720631007
+    }
+  ],
+  "total_parts": 8,
+  "CAD_mass_g_at_assumed_density_1p27": 78.16624546445797,
+  "frame_bound": {
+    "axial_point_load_N": 50.0,
+    "rod_span_mm": 46.0,
+    "channel_I_mm4": 2174.8992248062013,
+    "root_stress_MPa_including_K1p5": 3.8826979419878676,
+    "midspan_deflection_mm_at_E1000": 0.04661901825621432,
+    "scope": "Linear open-channel beam bound, not whole-frame FEA or tested force. Connection/joint compliance and unequal rod preload still require checking."
+  },
+  "scope": "Experimental three-tie restraint/registration candidate. Eight printed parts, no purchased hardware. Not a print-ready or loaded-rack qualification claim."
+}

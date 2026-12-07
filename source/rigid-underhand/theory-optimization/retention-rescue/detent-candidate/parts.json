@@ -1,0 +1,42 @@
+{
+  "source_SHA256": "ec7cb9909282d2ba06e9bb1c07c9ed984f79d16d9bff171cbb94d7f182ad19a1",
+  "index_angle_deg": 59.55,
+  "leaf_thickness_mm": 0.6,
+  "cam_height_mm": 0.85,
+  "parts": [
+    {
+      "name": "output-shaft-detent",
+      "quantity": 1,
+      "volume_mm3": 4162.688335337424,
+      "bounding_box_mm": [
+        31.999998292650567,
+        31.999998292658173,
+        44.82124299516325
+      ]
+    },
+    {
+      "name": "spring-finger",
+      "quantity": 2,
+      "volume_mm3": 226.06307490367863,
+      "bounding_box_mm": [
+        21.800000202255617,
+        10.000075497581564,
+        6.100000200000006
+      ]
+    },
+    {
+      "name": "printed-coarse-screw",
+      "quantity": 2,
+      "volume_mm3": 36.75738341873901,
+      "bounding_box_mm": [
+        5.001560262941311,
+        5.001560262941311,
+        4.817649084905687
+      ]
+    }
+  ],
+  "assembly_parts": 5,
+  "CAD_mass_g_assuming_density_1p27": 5.954178150017469,
+  "scope": "Investigational side-insert/bottom-screw candidate; CAD mass not sliced consumption. Existing Bey shifts down 1.8mm. No print authorization or physical qualification.",
+  "underside_wing_relief_mm": 0.25
+}

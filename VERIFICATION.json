@@ -1,0 +1,36 @@
+{
+  "status": "ENGINEERED REPAIR CANDIDATE; NOT PHYSICALLY QUALIFIED",
+  "replacement_parts": 13,
+  "all_fasteners_printed": true,
+  "existing_parts_retained": [
+    "three housing sections",
+    "all three gears",
+    "input and middle shafts",
+    "existing rack",
+    "existing Bey",
+    "manual brake shoe and cam"
+  ],
+  "replaced": [
+    "old collars and rotating tie key",
+    "old output shaft"
+  ],
+  "plate_count": 2,
+  "slicer_grams": 90.62,
+  "slicer_seconds": 24464.0,
+  "slicer_duration": "6h 47m 44s",
+  "nominal_hook_checks": 15,
+  "hook_access_checks": 135,
+  "release_contact_path_poses": 555,
+  "moving_part_clearance_checks": 1336,
+  "max_required_mean_spring_lift_mm": 0.75,
+  "max_two_finger_elastic_energy_J_at_E2500": 3.337336162225184e-05,
+  "fine_mesh_worst_sampled_vonMises_MPa": 6.393756015732013,
+  "rejected_rack_included": false,
+  "printer_submitted": false,
+  "limitations": [
+    "Physical hard-pull root cause not conclusively isolated. The planar model does not reproduce the reported insertion/pull asymmetry.",
+    "Clamp beam/neck/rod bounds are not a loaded three-dimensional journal-alignment or friction/preload qualification.",
+    "Elastic release is a sampled equilibrium-field capacity path, not coupled transient brake/Bey/contact validation.",
+    "PETG modulus, anisotropy, friction, durability, thread fit and support removal remain unmeasured."
+  ]
+}

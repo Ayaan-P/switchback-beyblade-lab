@@ -1,0 +1,409 @@
+{
+  "old_negative_control": true,
+  "checks": 41,
+  "max_overlap_mm3": 27.062054326964205,
+  "failures": [
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.25,
+      "overlap_mm3": 0.36049973957308634
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.375,
+      "overlap_mm3": 1.6606916670710044
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.5,
+      "overlap_mm3": 3.011030669557102
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.625,
+      "overlap_mm3": 4.177065601588859
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.75,
+      "overlap_mm3": 5.353415667380905
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.875,
+      "overlap_mm3": 7.628837258495403
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.0,
+      "overlap_mm3": 9.573793304482333
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.125,
+      "overlap_mm3": 10.156874878829582
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.25,
+      "overlap_mm3": 10.387427297130719
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.375,
+      "overlap_mm3": 11.610270624590923
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.5,
+      "overlap_mm3": 12.506915128538395
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.625,
+      "overlap_mm3": 13.11751434247997
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.75,
+      "overlap_mm3": 13.397730086023042
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.875,
+      "overlap_mm3": 14.622873654379973
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.0,
+      "overlap_mm3": 15.439824326289862
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.125,
+      "overlap_mm3": 15.938579944582228
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.25,
+      "overlap_mm3": 16.180421118134234
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.375,
+      "overlap_mm3": 17.403510531483274
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.5,
+      "overlap_mm3": 18.300135170163756
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.625,
+      "overlap_mm3": 18.910723532202965
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.75,
+      "overlap_mm3": 19.19094616294328
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.875,
+      "overlap_mm3": 20.416084683093636
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.0,
+      "overlap_mm3": 21.23303634378564
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.125,
+      "overlap_mm3": 21.73178305482396
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.25,
+      "overlap_mm3": 21.97365285795287
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.375,
+      "overlap_mm3": 23.196741548733844
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.5,
+      "overlap_mm3": 24.093347694093403
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.625,
+      "overlap_mm3": 24.7039415341374
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.75,
+      "overlap_mm3": 24.98412736143559
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.875,
+      "overlap_mm3": 26.2013577042488
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.0,
+      "overlap_mm3": 27.01072738736076
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.125,
+      "overlap_mm3": 26.88682188884982
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.25,
+      "overlap_mm3": 26.376954914915892
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.375,
+      "overlap_mm3": 26.846453221048552
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.5,
+      "overlap_mm3": 26.98944554576988
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.625,
+      "overlap_mm3": 26.846370047066674
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.75,
+      "overlap_mm3": 26.376938283706245
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.875,
+      "overlap_mm3": 26.886925413248417
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 5.0,
+      "overlap_mm3": 27.062054326964205
+    }
+  ],
+  "rows": [
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.0,
+      "overlap_mm3": 2.944743147741123e-18
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.125,
+      "overlap_mm3": 0.0
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.25,
+      "overlap_mm3": 0.36049973957308634
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.375,
+      "overlap_mm3": 1.6606916670710044
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.5,
+      "overlap_mm3": 3.011030669557102
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.625,
+      "overlap_mm3": 4.177065601588859
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.75,
+      "overlap_mm3": 5.353415667380905
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 0.875,
+      "overlap_mm3": 7.628837258495403
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.0,
+      "overlap_mm3": 9.573793304482333
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.125,
+      "overlap_mm3": 10.156874878829582
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.25,
+      "overlap_mm3": 10.387427297130719
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.375,
+      "overlap_mm3": 11.610270624590923
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.5,
+      "overlap_mm3": 12.506915128538395
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.625,
+      "overlap_mm3": 13.11751434247997
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.75,
+      "overlap_mm3": 13.397730086023042
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 1.875,
+      "overlap_mm3": 14.622873654379973
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.0,
+      "overlap_mm3": 15.439824326289862
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.125,
+      "overlap_mm3": 15.938579944582228
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.25,
+      "overlap_mm3": 16.180421118134234
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.375,
+      "overlap_mm3": 17.403510531483274
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.5,
+      "overlap_mm3": 18.300135170163756
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.625,
+      "overlap_mm3": 18.910723532202965
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.75,
+      "overlap_mm3": 19.19094616294328
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 2.875,
+      "overlap_mm3": 20.416084683093636
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.0,
+      "overlap_mm3": 21.23303634378564
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.125,
+      "overlap_mm3": 21.73178305482396
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.25,
+      "overlap_mm3": 21.97365285795287
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.375,
+      "overlap_mm3": 23.196741548733844
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.5,
+      "overlap_mm3": 24.093347694093403
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.625,
+      "overlap_mm3": 24.7039415341374
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.75,
+      "overlap_mm3": 24.98412736143559
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 3.875,
+      "overlap_mm3": 26.2013577042488
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.0,
+      "overlap_mm3": 27.01072738736076
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.125,
+      "overlap_mm3": 26.88682188884982
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.25,
+      "overlap_mm3": 26.376954914915892
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.375,
+      "overlap_mm3": 26.846453221048552
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.5,
+      "overlap_mm3": 26.98944554576988
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.625,
+      "overlap_mm3": 26.846370047066674
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.75,
+      "overlap_mm3": 26.376938283706245
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 4.875,
+      "overlap_mm3": 26.886925413248417
+    },
+    {
+      "case": "screw helical withdrawal",
+      "travel_mm": 5.0,
+      "overlap_mm3": 27.062054326964205
+    }
+  ]
+}

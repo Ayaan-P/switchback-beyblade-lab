@@ -1,0 +1,29 @@
+{
+  "axial_seating_clearance_mm": 0.2510644912719726,
+  "rows": [
+    {
+      "drop_mm": 0.0,
+      "toe_interference_at_27deg_mm3": 0.09583756694063734
+    },
+    {
+      "drop_mm": 0.1,
+      "toe_interference_at_27deg_mm3": 0.03839808414502717
+    },
+    {
+      "drop_mm": 0.2,
+      "toe_interference_at_27deg_mm3": 0.005211802540926982
+    },
+    {
+      "drop_mm": 0.3,
+      "toe_interference_at_27deg_mm3": 0.0
+    },
+    {
+      "drop_mm": 0.4,
+      "toe_interference_at_27deg_mm3": 0.0
+    },
+    {
+      "drop_mm": 0.2510644912719726,
+      "toe_interference_at_27deg_mm3": 0.0
+    }
+  ]
+}

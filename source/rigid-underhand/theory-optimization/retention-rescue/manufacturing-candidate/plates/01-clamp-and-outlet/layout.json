@@ -1,0 +1,195 @@
+{
+  "material": "PETG",
+  "instances": [
+    {
+      "id": "01-tension-rod",
+      "part": "tension-rod",
+      "bounds": [
+        [
+          8.0,
+          8.0,
+          0.0
+        ],
+        [
+          22.0,
+          208.94366455078125,
+          7.800000190734863
+        ]
+      ],
+      "print_to_plate_translation": [
+        8,
+        8,
+        0
+      ]
+    },
+    {
+      "id": "02-tension-rod",
+      "part": "tension-rod",
+      "bounds": [
+        [
+          31.0,
+          8.0,
+          0.0
+        ],
+        [
+          45.0,
+          208.94366455078125,
+          7.800000190734863
+        ]
+      ],
+      "print_to_plate_translation": [
+        31,
+        8,
+        0
+      ]
+    },
+    {
+      "id": "03-tension-rod",
+      "part": "tension-rod",
+      "bounds": [
+        [
+          54.0,
+          8.0,
+          0.0
+        ],
+        [
+          68.0,
+          208.94366455078125,
+          7.800000190734863
+        ]
+      ],
+      "print_to_plate_translation": [
+        54,
+        8,
+        0
+      ]
+    },
+    {
+      "id": "04-end-frame",
+      "part": "end-frame",
+      "bounds": [
+        [
+          79.0,
+          8.0,
+          0.0
+        ],
+        [
+          185.0,
+          69.5,
+          19.350000381469727
+        ]
+      ],
+      "print_to_plate_translation": [
+        79,
+        8,
+        0
+      ]
+    },
+    {
+      "id": "05-end-frame",
+      "part": "end-frame",
+      "bounds": [
+        [
+          79.0,
+          82.0,
+          0.0
+        ],
+        [
+          185.0,
+          143.5,
+          19.350000381469727
+        ]
+      ],
+      "print_to_plate_translation": [
+        79,
+        82,
+        0
+      ]
+    },
+    {
+      "id": "06-printed-nut",
+      "part": "printed-nut",
+      "bounds": [
+        [
+          79.0,
+          160.0,
+          0.0
+        ],
+        [
+          95.0,
+          173.85640621185303,
+          8.0
+        ]
+      ],
+      "print_to_plate_translation": [
+        79,
+        160,
+        0
+      ]
+    },
+    {
+      "id": "07-printed-nut",
+      "part": "printed-nut",
+      "bounds": [
+        [
+          105.0,
+          160.0,
+          0.0
+        ],
+        [
+          121.0,
+          173.85640621185303,
+          8.0
+        ]
+      ],
+      "print_to_plate_translation": [
+        105,
+        160,
+        0
+      ]
+    },
+    {
+      "id": "08-printed-nut",
+      "part": "printed-nut",
+      "bounds": [
+        [
+          79.0,
+          187.0,
+          0.0
+        ],
+        [
+          95.0,
+          200.85640621185303,
+          8.0
+        ]
+      ],
+      "print_to_plate_translation": [
+        79,
+        187,
+        0
+      ]
+    },
+    {
+      "id": "09-output-shaft-detent",
+      "part": "output-shaft-detent",
+      "bounds": [
+        [
+          134.0,
+          160.0,
+          0.0
+        ],
+        [
+          165.99999809265137,
+          191.99999809265137,
+          44.81999969482422
+        ]
+      ],
+      "print_to_plate_translation": [
+        134,
+        160,
+        0
+      ]
+    }
+  ],
+  "printer_submitted": false
+}

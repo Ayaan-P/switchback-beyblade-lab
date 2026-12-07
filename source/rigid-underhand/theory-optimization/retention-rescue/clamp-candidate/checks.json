@@ -1,0 +1,50 @@
+{
+  "checks": 3709,
+  "explicit_surface_contact_rounding": [
+    {
+      "case": "installed",
+      "a": "back-frame",
+      "b": "case-brake-cover",
+      "overlap_mm3": 0.0001594740128181781,
+      "surface_contact_float32_rounding": {
+        "source_end_plane_error_mm": 2.9105522969530284e-06,
+        "two_ULP_separation_mm": 1.52587890625e-05,
+        "separated_overlap_mm3": 0.0
+      }
+    },
+    {
+      "case": "frame installation",
+      "a": "back-frame",
+      "b": "case-brake-cover",
+      "overlap_mm3": 0.0001594740128181781,
+      "surface_contact_float32_rounding": {
+        "source_end_plane_error_mm": 2.9105522969530284e-06,
+        "two_ULP_separation_mm": 1.52587890625e-05,
+        "separated_overlap_mm3": 0.0
+      }
+    }
+  ],
+  "max_overlap_mm3": 0.0001594740128181781,
+  "failures": [],
+  "retention_controls": {
+    "case-left_separation_0_-1": 150.080502940964,
+    "case-left_separation_0_1": 1737.886057132697,
+    "case-left_separation_1_-1": 181.11998538970886,
+    "case-left_separation_1_1": 181.1213032876857,
+    "case-left_separation_2_-1": 177.51682685874516,
+    "case-left_separation_2_1": 177.51708950313906,
+    "case-right_separation_0_-1": 1737.8860318571153,
+    "case-right_separation_0_1": 1127.7115813347357,
+    "case-right_separation_1_-1": 100.63998661041205,
+    "case-right_separation_1_1": 100.64071890527447,
+    "case-right_separation_2_-1": 115.84322489158697,
+    "case-right_separation_2_1": 115.84335249958309,
+    "case-brake-cover_separation_0_-1": 1127.711557856275,
+    "case-brake-cover_separation_0_1": 150.08056297110898,
+    "case-brake-cover_separation_1_-1": 79.52000122070285,
+    "case-brake-cover_separation_1_1": 79.5205798385097,
+    "case-brake-cover_separation_2_-1": 60.26672256720717,
+    "case-brake-cover_separation_2_1": 60.266846093406514
+  },
+  "scope": "Actual exported-mesh operating fit and assembly/service paths; rigid obstruction controls, NOT loaded frame/rod/thread certification. Printed fit, preload, vibration, creep, printability and pull-force verification remain outstanding."
+}

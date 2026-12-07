@@ -1,0 +1,621 @@
+{
+  "candidate": {
+    "radius_mm": 14.5,
+    "toe_angle_deg": 59.55
+  },
+  "cam_height_mm": 0.85,
+  "hanging_drop_control_mm": 0.35,
+  "chosen": {
+    "angle_deg": 59.55,
+    "locked_overlap_mm3": 0.0,
+    "hung_reverse_obstruction_mm3": 0.011896200723372496
+  },
+  "rows": [
+    {
+      "angle_deg": 57.0,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.05,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.1,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.15,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.2,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.25,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.3,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.35,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.4,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.45,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.5,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.55,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.6,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.65,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.7,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.75,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.8,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.85,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.9,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 57.95,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 58.0,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 58.05,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 58.1,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 58.15,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 58.2,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 58.25,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0
+    },
+    {
+      "angle_deg": 58.3,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 1.5847771288820286e-07
+    },
+    {
+      "angle_deg": 58.35,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 3.0230650665133765e-06
+    },
+    {
+      "angle_deg": 58.4,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 1.29705827040371e-05
+    },
+    {
+      "angle_deg": 58.45,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 3.4392589652681126e-05
+    },
+    {
+      "angle_deg": 58.5,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 7.164726317392817e-05
+    },
+    {
+      "angle_deg": 58.55,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.00012905981525486443
+    },
+    {
+      "angle_deg": 58.6,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.00021092290388666224
+    },
+    {
+      "angle_deg": 58.65,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0003214970392102501
+    },
+    {
+      "angle_deg": 58.7,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.00046501098460740437
+    },
+    {
+      "angle_deg": 58.75,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0006456621528156889
+    },
+    {
+      "angle_deg": 58.8,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0008676169971423148
+    },
+    {
+      "angle_deg": 58.85,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0011350113978523535
+    },
+    {
+      "angle_deg": 58.9,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.001451951043804793
+    },
+    {
+      "angle_deg": 58.95,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0018225118094079285
+    },
+    {
+      "angle_deg": 59.0,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.002250740126967285
+    },
+    {
+      "angle_deg": 59.05,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0027406533544919454
+    },
+    {
+      "angle_deg": 59.1,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.0032962401390333462
+    },
+    {
+      "angle_deg": 59.15,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.003921460775619862
+    },
+    {
+      "angle_deg": 59.2,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.00462024756185439
+    },
+    {
+      "angle_deg": 59.25,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.005396505148242192
+    },
+    {
+      "angle_deg": 59.3,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.00625411088431177
+    },
+    {
+      "angle_deg": 59.35,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.007196915160589817
+    },
+    {
+      "angle_deg": 59.4,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.008228741746499596
+    },
+    {
+      "angle_deg": 59.45,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.009353388124232642
+    },
+    {
+      "angle_deg": 59.5,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.01057462581866564
+    },
+    {
+      "angle_deg": 59.55,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.011896200723372496
+    },
+    {
+      "angle_deg": 59.6,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.013321833422793694
+    },
+    {
+      "angle_deg": 59.65,
+      "locked_overlap_mm3": 0.0,
+      "hung_reverse_obstruction_mm3": 0.014855219510624074
+    },
+    {
+      "angle_deg": 59.7,
+      "locked_overlap_mm3": 9.581950055445761e-08,
+      "hung_reverse_obstruction_mm3": 0.016500029904462976
+    },
+    {
+      "angle_deg": 59.75,
+      "locked_overlap_mm3": 2.2265318959647205e-06,
+      "hung_reverse_obstruction_mm3": 0.01825991115679737
+    },
+    {
+      "angle_deg": 59.8,
+      "locked_overlap_mm3": 1.0707732599542056e-05,
+      "hung_reverse_obstruction_mm3": 0.0201384857623626
+    },
+    {
+      "angle_deg": 59.85,
+      "locked_overlap_mm3": 3.016052522033185e-05,
+      "hung_reverse_obstruction_mm3": 0.022139346170249853
+    },
+    {
+      "angle_deg": 59.9,
+      "locked_overlap_mm3": 6.516657108875145e-05,
+      "hung_reverse_obstruction_mm3": 0.024263837707498414
+    },
+    {
+      "angle_deg": 59.95,
+      "locked_overlap_mm3": 0.00012026857616646901,
+      "hung_reverse_obstruction_mm3": 0.026507813296485938
+    },
+    {
+      "angle_deg": 60.0,
+      "locked_overlap_mm3": 0.0001999707987666694,
+      "hung_reverse_obstruction_mm3": 0.028866324878455942
+    },
+    {
+      "angle_deg": 60.05,
+      "locked_overlap_mm3": 0.00030873955044069404,
+      "hung_reverse_obstruction_mm3": 0.03133445947721943
+    },
+    {
+      "angle_deg": 60.1,
+      "locked_overlap_mm3": 0.00045100369014370884,
+      "hung_reverse_obstruction_mm3": 0.03390733878778779
+    },
+    {
+      "angle_deg": 60.15,
+      "locked_overlap_mm3": 0.0006311551117896253,
+      "hung_reverse_obstruction_mm3": 0.03658011376547235
+    },
+    {
+      "angle_deg": 60.2,
+      "locked_overlap_mm3": 0.0008535492253027657,
+      "hung_reverse_obstruction_mm3": 0.039347664411028486
+    },
+    {
+      "angle_deg": 60.25,
+      "locked_overlap_mm3": 0.0011225054312739126,
+      "hung_reverse_obstruction_mm3": 0.0422044339876785
+    },
+    {
+      "angle_deg": 60.3,
+      "locked_overlap_mm3": 0.0014423075893232494,
+      "hung_reverse_obstruction_mm3": 0.04514486799954709
+    },
+    {
+      "angle_deg": 60.35,
+      "locked_overlap_mm3": 0.0018172044802741807,
+      "hung_reverse_obstruction_mm3": 0.048163455250404386
+    },
+    {
+      "angle_deg": 60.4,
+      "locked_overlap_mm3": 0.0022514102622376237,
+      "hung_reverse_obstruction_mm3": 0.05125472732227469
+    },
+    {
+      "angle_deg": 60.45,
+      "locked_overlap_mm3": 0.0027491049207057916,
+      "hung_reverse_obstruction_mm3": 0.05441325806037316
+    },
+    {
+      "angle_deg": 60.5,
+      "locked_overlap_mm3": 0.0033144347127528704,
+      "hung_reverse_obstruction_mm3": 0.05763365101464341
+    },
+    {
+      "angle_deg": 60.55,
+      "locked_overlap_mm3": 0.003951512605436397,
+      "hung_reverse_obstruction_mm3": 0.060909719963425125
+    },
+    {
+      "angle_deg": 60.6,
+      "locked_overlap_mm3": 0.004664418708494814,
+      "hung_reverse_obstruction_mm3": 0.06423397000074242
+    },
+    {
+      "angle_deg": 60.65,
+      "locked_overlap_mm3": 0.005457200701431817,
+      "hung_reverse_obstruction_mm3": 0.06759883243962933
+    },
+    {
+      "angle_deg": 60.7,
+      "locked_overlap_mm3": 0.006333874255077197,
+      "hung_reverse_obstruction_mm3": 0.07099678925654485
+    },
+    {
+      "angle_deg": 60.75,
+      "locked_overlap_mm3": 0.0072984234477148895,
+      "hung_reverse_obstruction_mm3": 0.07442037249204392
+    },
+    {
+      "angle_deg": 60.8,
+      "locked_overlap_mm3": 0.008354801175862403,
+      "hung_reverse_obstruction_mm3": 0.07786216365810203
+    },
+    {
+      "angle_deg": 60.85,
+      "locked_overlap_mm3": 0.009506929559788622,
+      "hung_reverse_obstruction_mm3": 0.08131479315205509
+    },
+    {
+      "angle_deg": 60.9,
+      "locked_overlap_mm3": 0.010758700100405222,
+      "hung_reverse_obstruction_mm3": 0.08477093967701407
+    },
+    {
+      "angle_deg": 60.95,
+      "locked_overlap_mm3": 0.012113967842666995,
+      "hung_reverse_obstruction_mm3": 0.08822332966868737
+    },
+    {
+      "angle_deg": 61.0,
+      "locked_overlap_mm3": 0.013576561628734302,
+      "hung_reverse_obstruction_mm3": 0.09166473672852313
+    },
+    {
+      "angle_deg": 61.05,
+      "locked_overlap_mm3": 0.015150284108553846,
+      "hung_reverse_obstruction_mm3": 0.09508798106305448
+    },
+    {
+      "angle_deg": 61.1,
+      "locked_overlap_mm3": 0.0168389092036334,
+      "hung_reverse_obstruction_mm3": 0.09848592892939367
+    },
+    {
+      "angle_deg": 61.15,
+      "locked_overlap_mm3": 0.018646182479125306,
+      "hung_reverse_obstruction_mm3": 0.1018514920867702
+    },
+    {
+      "angle_deg": 61.2,
+      "locked_overlap_mm3": 0.02057582151117726,
+      "hung_reverse_obstruction_mm3": 0.105177627254017
+    },
+    {
+      "angle_deg": 61.25,
+      "locked_overlap_mm3": 0.022631516249643435,
+      "hung_reverse_obstruction_mm3": 0.10845733557295553
+    },
+    {
+      "angle_deg": 61.3,
+      "locked_overlap_mm3": 0.02481692937620683,
+      "hung_reverse_obstruction_mm3": 0.11168366207755025
+    },
+    {
+      "angle_deg": 61.35,
+      "locked_overlap_mm3": 0.027135696658001363,
+      "hung_reverse_obstruction_mm3": 0.11484969516879062
+    },
+    {
+      "angle_deg": 61.4,
+      "locked_overlap_mm3": 0.029591427296797423,
+      "hung_reverse_obstruction_mm3": 0.11794856719444692
+    },
+    {
+      "angle_deg": 61.45,
+      "locked_overlap_mm3": 0.03218770427381484,
+      "hung_reverse_obstruction_mm3": 0.12097441146892216
+    },
+    {
+      "angle_deg": 61.5,
+      "locked_overlap_mm3": 0.03492794618247108,
+      "hung_reverse_obstruction_mm3": 0.12392410665379283
+    },
+    {
+      "angle_deg": 61.55,
+      "locked_overlap_mm3": 0.03781493376104261,
+      "hung_reverse_obstruction_mm3": 0.12679502575898596
+    },
+    {
+      "angle_deg": 61.6,
+      "locked_overlap_mm3": 0.04085126279959894,
+      "hung_reverse_obstruction_mm3": 0.12958455769831004
+    },
+    {
+      "angle_deg": 61.65,
+      "locked_overlap_mm3": 0.04403951690001251,
+      "hung_reverse_obstruction_mm3": 0.13229010709381167
+    },
+    {
+      "angle_deg": 61.7,
+      "locked_overlap_mm3": 0.047382267630841635,
+      "hung_reverse_obstruction_mm3": 0.1349090940821558
+    },
+    {
+      "angle_deg": 61.75,
+      "locked_overlap_mm3": 0.05088207231708197,
+      "hung_reverse_obstruction_mm3": 0.1374389541230107
+    },
+    {
+      "angle_deg": 61.8,
+      "locked_overlap_mm3": 0.05454083465905657,
+      "hung_reverse_obstruction_mm3": 0.1398771378093975
+    },
+    {
+      "angle_deg": 61.85,
+      "locked_overlap_mm3": 0.05835894266864372,
+      "hung_reverse_obstruction_mm3": 0.14222120568817695
+    },
+    {
+      "angle_deg": 61.9,
+      "locked_overlap_mm3": 0.062336568322616026,
+      "hung_reverse_obstruction_mm3": 0.1444696257201489
+    },
+    {
+      "angle_deg": 61.95,
+      "locked_overlap_mm3": 0.06647388500651707,
+      "hung_reverse_obstruction_mm3": 0.1466213581593186
+    },
+    {
+      "angle_deg": 62.0,
+      "locked_overlap_mm3": 0.070771067516831,
+      "hung_reverse_obstruction_mm3": 0.14867536462941025
+    },
+    {
+      "angle_deg": 62.05,
+      "locked_overlap_mm3": 0.0752282920631368,
+      "hung_reverse_obstruction_mm3": 0.15063060304255524
+    },
+    {
+      "angle_deg": 62.1,
+      "locked_overlap_mm3": 0.07984573627030736,
+      "hung_reverse_obstruction_mm3": 0.15248602763961924
+    },
+    {
+      "angle_deg": 62.15,
+      "locked_overlap_mm3": 0.08462357918071164,
+      "hung_reverse_obstruction_mm3": 0.15424058902939666
+    },
+    {
+      "angle_deg": 62.2,
+      "locked_overlap_mm3": 0.08956200125643032,
+      "hung_reverse_obstruction_mm3": 0.1558932343083586
+    },
+    {
+      "angle_deg": 62.25,
+      "locked_overlap_mm3": 0.09466118438150235,
+      "hung_reverse_obstruction_mm3": 0.15744378740851417
+    },
+    {
+      "angle_deg": 62.3,
+      "locked_overlap_mm3": 0.09992131186416942,
+      "hung_reverse_obstruction_mm3": 0.15889511786656957
+    },
+    {
+      "angle_deg": 62.35,
+      "locked_overlap_mm3": 0.10534256843915063,
+      "hung_reverse_obstruction_mm3": 0.16025073685008423
+    },
+    {
+      "angle_deg": 62.4,
+      "locked_overlap_mm3": 0.11092514026993541,
+      "hung_reverse_obstruction_mm3": 0.1615141334295465
+    },
+    {
+      "angle_deg": 62.45,
+      "locked_overlap_mm3": 0.11666921495107874,
+      "hung_reverse_obstruction_mm3": 0.16268877482654404
+    },
+    {
+      "angle_deg": 62.5,
+      "locked_overlap_mm3": 0.12257498151053224,
+      "hung_reverse_obstruction_mm3": 0.16377810665939144
+    },
+    {
+      "angle_deg": 62.55,
+      "locked_overlap_mm3": 0.1286426304119741,
+      "hung_reverse_obstruction_mm3": 0.16478555318625554
+    },
+    {
+      "angle_deg": 62.6,
+      "locked_overlap_mm3": 0.13487235355716837,
+      "hung_reverse_obstruction_mm3": 0.1657145175458172
+    },
+    {
+      "angle_deg": 62.65,
+      "locked_overlap_mm3": 0.14126434428833698,
+      "hung_reverse_obstruction_mm3": 0.16656838199548465
+    },
+    {
+      "angle_deg": 62.7,
+      "locked_overlap_mm3": 0.14781879739054712,
+      "hung_reverse_obstruction_mm3": 0.1673505081472203
+    },
+    {
+      "angle_deg": 62.75,
+      "locked_overlap_mm3": 0.15453590909411583,
+      "hung_reverse_obstruction_mm3": 0.1680642372009853
+    },
+    {
+      "angle_deg": 62.8,
+      "locked_overlap_mm3": 0.1614158770770386,
+      "hung_reverse_obstruction_mm3": 0.16871289017585434
+    },
+    {
+      "angle_deg": 62.85,
+      "locked_overlap_mm3": 0.16845889417573537,
+      "hung_reverse_obstruction_mm3": 0.16929976813881698
+    },
+    {
+      "angle_deg": 62.9,
+      "locked_overlap_mm3": 0.17566293101082683,
+      "hung_reverse_obstruction_mm3": 0.16982815243131494
+    },
+    {
+      "angle_deg": 62.95,
+      "locked_overlap_mm3": 0.18302049041016968,
+      "hung_reverse_obstruction_mm3": 0.17030130489352244
+    },
+    {
+      "angle_deg": 63.0,
+      "locked_overlap_mm3": 0.19052329854148192,
+      "hung_reverse_obstruction_mm3": 0.17072246808642386
+    }
+  ],
+  "scope": "Actual triangular cam against actual socket, not a contact-force/holding test."
+}

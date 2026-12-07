@@ -1,0 +1,71 @@
+{
+  "output_axis_launcher_y_mm": 85.94366926962348,
+  "interface": "bey-r1",
+  "units": "mm",
+  "axis": "+Z",
+  "bey_source_pose": {
+    "translation_mm": [
+      0,
+      0,
+      0
+    ],
+    "entry_angle_deg": 0,
+    "retained_angle_deg": 30
+  },
+  "legacy_holder_bey_z_offset_mm": 0.0,
+  "repair_holder_bey_z_offset_mm": -1.8,
+  "detent_angles_deg": [
+    59.55,
+    239.55
+  ],
+  "protected_envelope": {
+    "radius_mm": 18.05,
+    "z_min_mm": -18.4,
+    "z_max_mm": -7.9
+  },
+  "reference_properties": {
+    "CAD_mass_g_at_assumed_PETG_density_1p27": 35.54435781241384,
+    "polar_inertia_kg_m2": 1.0077829818838806e-05,
+    "bounds_mm": [
+      [
+        -24.997243881225586,
+        -25.48499298095703,
+        -35.0
+      ],
+      [
+        28.5,
+        25.48499298095703,
+        -8.0
+      ]
+    ],
+    "centre_of_mass_mm": [
+      0.00014514102244328787,
+      0.002256285418272687,
+      -22.012644107430738
+    ]
+  },
+  "status": "Geometry contract; launch strength, inertia capacity and physical fit not certified",
+  "files_SHA256": {
+    "protected-hub.stl": "8647ea766a7ceb6fe8c0105e5fc1aaf2d01cd1e4efa2db0acc751030624c8331",
+    "check_bey.py": "55a08e750054948324d4f49c561e463c71d38d69aa52e65b0c70ac4f6482d915",
+    "protected-envelope.stl": "943a30c226e3b6544e944da4df7d4be291d50f2d52ce9dd9110e3c743c61f671",
+    "protected-hub.step": "684e3e50cfa3d9fe86127685ae39bc11720ac303e4acd659f213722908d5a6f9",
+    "legacy-holder.stl": "a31b90a78beb2a69a016215a9dafeb30b96651c977aff6a730492b902bb6460c",
+    "spring-finger.stl": "252f9d26ef63ba07657c69a4cd1633a098ea642af9a8201768b5820322c49bb9",
+    "spring-finger.step": "9a5bce50d63ebcb65c68807a3160b34337461c2ede0166ffbd4c041b9c5ad15a",
+    "output-shaft-detent.stl": "cfb566d17175055acd3c19489f69f9333dcfcbaceee95829dc42bc49f2cd74bb",
+    "printed-coarse-screw.stl": "f3b8bd7ed94eef2623e5bed4970a194d43760d7d518675953169ef6b3af1c43b",
+    "output-shaft-detent.step": "22194ba553fe1338ba52a20653109fb8626061a48a99c8667500c8456fccbbb0",
+    "selftest.py": "cc52eb8c26f0e370061e005ed5e872d0f9a71838508de01e001f8289cd03a2c6",
+    "requirements.txt": "e11f56d103bc1ff2c87afe42a8bfb9245e16627c050a5699e3f263c172c45aca",
+    "printed-coarse-screw.step": "9b01e290cacdb55e9cde457c2ac9d29ce506b9ea8e24fba43cf484ffcc827059",
+    "protected-envelope.step": "e2bd7889506847f2e136cb0fd0395e6e24760dfd3d689c103343cd9495f70817",
+    "reference-bey.step": "d0346e016002c1a110f79ee2ecd6149b00ddd35962e6e8e53bacacc7779eda56",
+    "checker-selftest.json": "159a53571b867fd4e5afedcff43ed45190f6a7e0b5213c14d0003e3f7ed83f06",
+    "README.md": "573e9580ff1f9c9b6d5e1f6a83bd188ccc5329da259fa12221cf537e9877bb6b",
+    "DOT-BRIEF.md": "45448a5a829f62df43eb9511c2142293c42c67b691331504c00253987788855f",
+    "reference-bey.stl": "7e2459527a29027194a075117320614389bb450bd41e9f65368111d0878cbc14",
+    "legacy-holder.step": "2bc7e9b5c797aee7c1ff60025f02bb3bff7aacd5cb2df1744641e782077ec9b1",
+    "reference-check.json": "c4133c262d4e3491938ec16534a584bac5a92b10f9f6db2d19db9aa1061fcd44"
+  }
+}
