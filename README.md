@@ -1,6 +1,11 @@
 # Switchback Beyblade launcher lab
 
-A print-only 5.33:1 launcher project and a versioned geometry interface for independently designed Beys. **Mk 1.1 is in refinement, not released or physically qualified.** The checked repair candidate is an engineering baseline, not a demonstrated fix for all v1 faults.
+## Current printable prototype: Mk1.1-RC1
+
+[Download the two native PETG plates and full verified source package](https://github.com/Ayaan-P/switchback-beyblade-lab/releases/tag/mk1.1-rc1). **92.17g / 7h05m05s**, 13 functional replacement parts; no purchased hardware. [Assembly and print instructions](releases/mk1.1-rc1/START-HERE.md). This is a physically unvalidated prototype, not a guaranteed resolution of the reported hard pulling. The published **bey-r1 interface is unchanged**.
+
+
+A print-only 5.33:1 launcher project and a versioned geometry interface for independently designed Beys. **Mk 1.1 has a printable prototype prerelease, not a physically qualified production release.** The checked repair candidate is an engineering baseline, not a demonstrated fix for all v1 faults.
 
 ## Designing a compatible Bey — start here
 

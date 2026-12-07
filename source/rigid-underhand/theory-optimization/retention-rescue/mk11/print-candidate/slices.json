@@ -1,0 +1,28 @@
+[
+  {
+    "plate": "01-clamp-and-outlet",
+    "path": "plates/01-clamp-and-outlet/Launcher-V1-01-clamp-and-outlet.3mf",
+    "SHA256": "8ef01c1598c38db3d77715f0a0e0cc357712443d4108a704f02d4aa079b1270e",
+    "Gcode_SHA256": "064278d99902c70fbb578645e805109ce9bdd806a248deff4d7e152a087642da",
+    "instances": 9,
+    "material": "PETG",
+    "grams": 91.39,
+    "estimated_seconds": 24516.0,
+    "slice_return_code": 0,
+    "native_reopen_return_code": 0,
+    "printer_submitted": false
+  },
+  {
+    "plate": "02-retention-springs",
+    "path": "plates/02-retention-springs/Launcher-V1-02-retention-springs.3mf",
+    "SHA256": "82a3bb4745eb65a32eabd5151a5b6d66fc40e35a8f58315af3aba1a970a770cd",
+    "Gcode_SHA256": "f47cac7770df370d57f23e9bbc39d58785ce77d974bce22f6c1196841f34eb7c",
+    "instances": 4,
+    "material": "PETG",
+    "grams": 0.78,
+    "estimated_seconds": 989.0,
+    "slice_return_code": 0,
+    "native_reopen_return_code": 0,
+    "printer_submitted": false
+  }
+]

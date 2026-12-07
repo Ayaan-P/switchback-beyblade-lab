@@ -1,0 +1,58 @@
+{
+  "archive_SHA256": "8a93064c1071345e15649f0105085aa2d0af7a53974cfc9339346f164389a545",
+  "archive_bytes": 69329080,
+  "manifest_entries_checked": 155,
+  "fresh_source_build_and_tests": [
+    {
+      "script": "coupling_revision.py",
+      "returncode": 0
+    },
+    {
+      "script": "clamp_revision.py",
+      "returncode": 0
+    },
+    {
+      "script": "mk11/upper_rail_revision.py",
+      "returncode": 0
+    },
+    {
+      "script": "verify_coupling_nominal.py",
+      "returncode": 0
+    },
+    {
+      "script": "test_coupling_access.py",
+      "returncode": 0
+    },
+    {
+      "script": "mk11/verify_upper_rail.py",
+      "returncode": 0
+    }
+  ],
+  "selected_mesh_rebuild_comparisons": [
+    {
+      "part": "mk11/upper-rail-candidate/end-frame.stl",
+      "symmetric_difference_mm3": 0.0
+    },
+    {
+      "part": "mk11/upper-rail-candidate/tension-rod.stl",
+      "symmetric_difference_mm3": 0.0
+    },
+    {
+      "part": "mk11/upper-rail-candidate/printed-nut.stl",
+      "symmetric_difference_mm3": 0.0
+    },
+    {
+      "part": "detent-candidate/output-shaft-detent.stl",
+      "symmetric_difference_mm3": 0.0
+    },
+    {
+      "part": "detent-candidate/spring-finger.stl",
+      "symmetric_difference_mm3": 0.0
+    },
+    {
+      "part": "detent-candidate/printed-coarse-screw.stl",
+      "symmetric_difference_mm3": 0.0
+    }
+  ],
+  "scope": "Fresh extraction using the installed local CAD environment; not a clean-machine dependency installation or physical operation. Six selected geometries rebuilt; nominal retention/access and new frame assembly/moving regressions executed."
+}

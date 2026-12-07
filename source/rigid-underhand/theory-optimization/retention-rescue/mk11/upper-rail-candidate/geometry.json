@@ -1,0 +1,19 @@
+{
+  "volume_mm3": 20895.74259986572,
+  "rod_axes_xz_mm": [
+    [
+      -46.0,
+      16.0
+    ],
+    [
+      0.0,
+      48.0
+    ],
+    [
+      46.0,
+      16.0
+    ]
+  ],
+  "source_SHA256": "9805c341d67127769c53eb541503ea8871f4d6ffd83841e143bb5d36fe534df8",
+  "scope": "Upper-rail reinforcement candidate, not selected or physically qualified."
+}

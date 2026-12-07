@@ -1,0 +1,23 @@
+{
+  "version": "Mk1.1-RC1",
+  "status": "PRINTABLE FUNCTIONAL PROTOTYPE; NOT PHYSICALLY VALIDATED",
+  "replacement_parts": 13,
+  "unique_replacement_geometries": 6,
+  "plate_count": 2,
+  "sliced_grams": 92.17,
+  "sliced_seconds": 25505.0,
+  "sliced_duration": "7h 5m 5s",
+  "bey_interface": "bey-r1 unchanged",
+  "assembly_service_checks": 3709,
+  "moving_clearance_checks": 1336,
+  "elastic_capacity_poses": 555,
+  "structural_mesh_convergence": true,
+  "all_fasteners_printed": true,
+  "printer_submitted": false,
+  "limitations": [
+    "Physical hard-pull cause is not conclusively isolated; this does not guarantee that the existing printed drivetrain is free of residual support, distortion or friction.",
+    "Frame FEA uses ideal bonded head seats and assumed homogeneous material, not coupled shell/shaft/preload contact.",
+    "Solved elastic capacity paths are not a coupled transient brake/Bey/contact simulation.",
+    "Actual thread fit, handling retention, pull effort, release and durability need first physical operation."
+  ]
+}

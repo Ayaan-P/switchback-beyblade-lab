@@ -1,0 +1,39 @@
+{
+  "checks": 1336,
+  "failures": [],
+  "native_end_face_contacts": [
+    {
+      "frame": "front",
+      "case": "case-left",
+      "overlap_mm3": 0.0
+    },
+    {
+      "frame": "front",
+      "case": "case-right",
+      "overlap_mm3": 0.0
+    },
+    {
+      "frame": "front",
+      "case": "case-brake-cover",
+      "overlap_mm3": 0.0
+    },
+    {
+      "frame": "back",
+      "case": "case-left",
+      "overlap_mm3": 0.0
+    },
+    {
+      "frame": "back",
+      "case": "case-right",
+      "overlap_mm3": 0.0
+    },
+    {
+      "frame": "back",
+      "case": "case-brake-cover",
+      "overlap_mm3": 0.0
+    }
+  ],
+  "source_verifier_SHA256": "73f56016e2e20c36b94cf58779049811a47c21cf7f4d7c02355184b06f0abcd3",
+  "frame_STL_SHA256": "db3ba10eab102cdeb9252ae4f28df1588976d1ca411eedf6e1e30e6a18dee160",
+  "scope": "Actual moving-part checks with new frame/tie axes; baseline beam approximations excluded. Not contact release dynamics or loaded journal alignment qualification."
+}

@@ -1,0 +1,90 @@
+{
+  "material": "PETG",
+  "instances": [
+    {
+      "id": "01-spring-finger",
+      "part": "spring-finger",
+      "bounds": [
+        [
+          95.0,
+          95.0,
+          0.0
+        ],
+        [
+          116.79999923706055,
+          101.09999990463257,
+          10.0
+        ]
+      ],
+      "print_to_plate_translation": [
+        95,
+        95,
+        0
+      ]
+    },
+    {
+      "id": "02-spring-finger",
+      "part": "spring-finger",
+      "bounds": [
+        [
+          95.0,
+          112.0,
+          0.0
+        ],
+        [
+          116.79999923706055,
+          118.09999990463257,
+          10.0
+        ]
+      ],
+      "print_to_plate_translation": [
+        95,
+        112,
+        0
+      ]
+    },
+    {
+      "id": "03-printed-coarse-screw",
+      "part": "printed-coarse-screw",
+      "bounds": [
+        [
+          130.0,
+          95.0,
+          0.0
+        ],
+        [
+          135.0,
+          100.0,
+          4.799999713897705
+        ]
+      ],
+      "print_to_plate_translation": [
+        130,
+        95,
+        0
+      ]
+    },
+    {
+      "id": "04-printed-coarse-screw",
+      "part": "printed-coarse-screw",
+      "bounds": [
+        [
+          147.0,
+          95.0,
+          0.0
+        ],
+        [
+          152.0,
+          100.0,
+          4.799999713897705
+        ]
+      ],
+      "print_to_plate_translation": [
+        147,
+        95,
+        0
+      ]
+    }
+  ],
+  "printer_submitted": false
+}

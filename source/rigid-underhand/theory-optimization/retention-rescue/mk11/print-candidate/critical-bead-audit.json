@@ -1,0 +1,26 @@
+{
+  "model_extrusion_segments": 12350,
+  "features": {
+    "Inner wall": 3768,
+    "Outer wall": 8450,
+    "Overhang wall": 66,
+    "Bridge": 12,
+    "Internal solid infill": 16,
+    "Gap infill": 10,
+    "Top surface": 28
+  },
+  "actual_spring_checks": [
+    {
+      "instance_y": 95.0,
+      "critical_beam_missing_length_mm": 0.0,
+      "cam_tip_loss_mm": 1.9999999949504854e-06
+    },
+    {
+      "instance_y": 112.0,
+      "critical_beam_missing_length_mm": 0.0,
+      "cam_tip_loss_mm": 1.9999999949504854e-06
+    }
+  ],
+  "printer_submitted": false,
+  "scope": "Native Gcode centreline/nominal width reconstruction, not measured extrusion dimensions. Critical free beam deposited continuously; cam tip truncation bounded relative to CAD."
+}

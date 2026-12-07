@@ -1,0 +1,42 @@
+{
+  "cases": [
+    {
+      "shell": "left",
+      "rail": "lower",
+      "fine_deflection_mm": 0.2727443611940883,
+      "relative_mesh_change": 0.0030081632305859066
+    },
+    {
+      "shell": "left",
+      "rail": "upper",
+      "fine_deflection_mm": 0.07907998352060724,
+      "relative_mesh_change": 0.01903208563365076
+    },
+    {
+      "shell": "middle",
+      "rail": "lower",
+      "fine_deflection_mm": 0.34268838739768415,
+      "relative_mesh_change": 0.004409508569095193
+    },
+    {
+      "shell": "middle",
+      "rail": "upper",
+      "fine_deflection_mm": 0.10275515449776583,
+      "relative_mesh_change": 0.014649290856602241
+    },
+    {
+      "shell": "cover",
+      "rail": "lower",
+      "fine_deflection_mm": 0.25921776196800206,
+      "relative_mesh_change": 0.010546541177905058
+    },
+    {
+      "shell": "cover",
+      "rail": "upper",
+      "fine_deflection_mm": 0.09449652268197525,
+      "relative_mesh_change": 0.032507456523300955
+    }
+  ],
+  "all_under_5_percent": true,
+  "scope": "Comparative linear isotropic P2 elasticity; fully bonded ideal rod-head seats, distributed 50N one-shell/one-rail patch loads, E1000MPa, nu.38. No preload/contact/threads, material allowable, creep, fatigue or physical acceptance. Stress peaks at ideal fixture edges not design allowables."
+}
